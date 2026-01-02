@@ -24,7 +24,7 @@ $theme = $_COOKIE['theme'] ?? 'light';
 </head>
 <body>
 
-<h2>Welcome, <?php echo $_SESSION['student_name']; ?> 🎓</h2>
+<h2>Welcome, <?php echo $_SESSION['student_name']; ?> </h2> 
 
 <nav>
     <a href="dashboard.php">Dashboard</a>
